@@ -6,14 +6,14 @@ import (
 	"os/exec"
 
 	_ "github.com/dgrijalva/jwt-go"
-	_ "github.com/gogo/protobuf/proto"
+	//_ "github.com/gogo/protobuf/proto"
 
 	// _ "github.com/hashicorp/golang-lru"
 	_ "github.com/owncast/owncast/logging"
 )
 
 func main() {
-	// test comment..
+	// test comment...
 	fmt.Println("Hello world!")
 
 	fmt.Println("Hello world")
